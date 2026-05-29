@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roxy &amp; Plato Universe</title>
+<meta name="description" content="Five gentle, colorful games for kids under 6. No ads, no in-app purchases, no data collected.">
+<style>
+  :root{--sun:#FFC857;--roxy:#FF7A3C;--plato:#4FC3E0;--cocoa:#3A2E2A;--cream:#FFFDF7;--grass:#7CC576}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;color:var(--cocoa);
+    background:radial-gradient(120% 80% at 50% 0%,#FFF6DD 0%,#FFE9B0 60%,#FFD98A 100%);min-height:100vh}
+  .wrap{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+  header{text-align:center;padding-top:24px}
+  .logo{width:128px;height:auto}
+  h1{font-size:clamp(30px,7vw,52px);margin:.3em 0 .1em;font-weight:800}
+  .u{color:var(--plato)} h1{color:var(--roxy)}
+  .tag{font-size:clamp(16px,3.6vw,20px);color:var(--cocoa);opacity:.8;margin:0 0 22px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 8px}
+  .badge{background:var(--cream);border:3px solid var(--cocoa);border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px;box-shadow:0 4px 0 rgba(58,46,42,.15)}
+  .pals{display:flex;justify-content:center;gap:8px;margin:10px 0}
+  .pals svg{width:120px;height:auto;filter:drop-shadow(0 8px 0 rgba(58,46,42,.12))}
+  h2{font-size:26px;margin:40px 0 14px;text-align:center}
+  .games{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .card{background:var(--cream);border:3px solid var(--cocoa);border-radius:22px;padding:18px 20px;box-shadow:0 6px 0 rgba(58,46,42,.15)}
+  .card h3{margin:0 0 6px;font-size:19px}
+  .card p{margin:0;font-size:15px;line-height:1.5;opacity:.85}
+  footer{text-align:center;margin-top:46px;font-size:15px;line-height:2}
+  footer a{color:var(--roxy);font-weight:700}
+  .price{display:inline-block;background:var(--grass);color:#fff;border:3px solid var(--cocoa);border-radius:999px;padding:10px 22px;font-weight:800;font-size:18px;box-shadow:0 5px 0 rgba(58,46,42,.2);margin-top:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="logo" viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" aria-label="White and White Consultants">
+      <defs>
+        <linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FF9A5B"/><stop offset="100%" stop-color="#FF7A3C"/></linearGradient>
+        <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#7AD6EE"/><stop offset="100%" stop-color="#4FC3E0"/></linearGradient>
+        <radialGradient id="s" cx="50%" cy="42%" r="60%"><stop offset="0%" stop-color="#FFE9A8"/><stop offset="100%" stop-color="#FFC857"/></radialGradient>
+      </defs>
+      <g transform="translate(24,28)" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M0,6 L20,84 L44,30 L68,84 L88,6" stroke="#3A2E2A" stroke-width="26"/><path d="M0,6 L20,84 L44,30 L68,84 L88,6" stroke="url(#o)" stroke-width="15"/></g>
+      <g transform="translate(64,28)" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M0,6 L20,84 L44,30 L68,84 L88,6" stroke="#3A2E2A" stroke-width="26"/><path d="M0,6 L20,84 L44,30 L68,84 L88,6" stroke="url(#b)" stroke-width="15"/></g>
+      <g transform="translate(100,30)"><path d="M0,-15 L4.3,-4.8 L15,-4.6 L6.5,2 L9.5,12.5 L0,6 L-9.5,12.5 L-6.5,2 L-15,-4.6 L-4.3,-4.8 Z" fill="url(#s)" stroke="#3A2E2A" stroke-width="3.4" stroke-linejoin="round"/></g>
+    </svg>
+    <h1>Roxy &amp; Plato <span class="u">Universe</span></h1>
+    <p class="tag">Five gentle, colorful games for little learners, ages 2–6.</p>
+    <div class="badges">
+      <span class="badge">No ads</span>
+      <span class="badge">No in-app purchases</span>
+      <span class="badge">Collects no data</span>
+      <span class="badge">Made for kids under 6</span>
+      <span class="badge">Works offline</span>
+    </div>
+    <div><span class="price">$2.99 · pay once, yours forever</span></div>
+  </header>
+
+  <h2>Five games in one happy app</h2>
+  <div class="games">
+    <div class="card"><h3>🦊 Color Chase</h3><p>Sort falling toys into matching color baskets.</p></div>
+    <div class="card"><h3>🐶 Plato's Number Hop</h3><p>Hop across the lily pads, counting 1, 2, 3.</p></div>
+    <div class="card"><h3>🌸 Roxy's Letter Garden</h3><p>Tap letters to grow a garden of flowers.</p></div>
+    <div class="card"><h3>⭐ Chase the Stars</h3><p>A gentle tap-to-jump adventure collecting stars.</p></div>
+    <div class="card"><h3>🃏 Memory Match</h3><p>Flip cards to find matching pairs of friends.</p></div>
+  </div>
+
+  <footer>
+    <p>Made with care by <strong>White &amp; White Consultants, LLC</strong>.</p>
+    <p><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="support.html">Support</a> &nbsp;·&nbsp; <a href="mailto:hello@roxyandplato.com">Contact</a></p>
+    <p style="opacity:.6;font-size:13px">© 2026 White &amp; White Consultants, LLC</p>
+  </footer>
+</div>
+</body>
+</html>
